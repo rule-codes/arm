@@ -3,4 +3,5 @@ description: "Shared root namespace for Arm documents."
 homepage: "https://rule.codes"
 readme:
   family: E
+embedded-target: ARM
 layer: standards
