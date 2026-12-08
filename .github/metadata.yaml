@@ -4,4 +4,4 @@ homepage: "https://rule.codes"
 readme:
   family: E
 embedded-target: ARM
-layer: standards
+class: standard
