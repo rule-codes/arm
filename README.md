@@ -1,7 +1,30 @@
 # arm
 
-Shared root namespace for Arm documents. It declares `ARM` and nothing else; a package named `arm-x` extends it with `ARM.X`.
+Shared root namespace for Arm documents.
 
-## Laws
+Class: standard.
 
-- `ARM` is an uninhabited namespace. A package named `arm-x` declares `ARM.X` beneath it and depends on this package.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/arm", branch: "main")`
+- `.product(name: "ARM", package: "arm")`
+
+## Products
+
+- `ARM` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### ARM
+
+- `ARM` (enum)
