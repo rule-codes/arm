@@ -1,4 +1,4 @@
-# arm
+# arm-publications
 
 Shared root namespace for Arm documents.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/arm", branch: "main")`
-- `.product(name: "ARM", package: "arm")`
+- `.package(url: "https://github.com/rule-codes/arm-publications", branch: "main")`
+- `.product(name: "ARM", package: "arm-publications")`
 
 ## Products
 
